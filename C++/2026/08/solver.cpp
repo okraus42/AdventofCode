@@ -56,7 +56,7 @@ char findChar(const std::string& seed, long long n)
 		{
 			long long mid = lo + (hi - lo) / 2;
 
-			if (stop + mid * (mid + 1) / 2>= n)
+			if (stop + mid * (mid + 1) / 2 >= n)
 				hi = mid;
 			else
 				lo = mid + 1;
